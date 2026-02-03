@@ -1,0 +1,39 @@
+TASK 1: Selenium WebDriver Automation
+ORGANIZATION: CODTECH
+DOMAIN: Test Automation
+LANGUAGE: Java
+
+------------------------------------
+TEST CASE 1: Login Functionality
+------------------------------------
+Steps:
+1. Launch Chrome browser
+2. Navigate to login page
+3. Enter valid username and password
+4. Click Login button
+
+Expected Result:
+User should log in successfully
+
+Actual Result:
+User logged in successfully
+
+Status: PASS
+
+------------------------------------
+TEST CASE 2: Navigation Functionality
+------------------------------------
+Steps:
+1. Click Logout button
+2. Verify navigation to login page
+
+Expected Result:
+User should return to login page
+
+Actual Result:
+User returned to login page
+
+Status: PASS
+
+------------------------------------
+OVERALL RESULT: PASS
